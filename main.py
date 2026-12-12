@@ -1,4 +1,5 @@
 import os
+from math import isfinite
 import logging
 import requests
 import asyncio
@@ -10883,7 +10884,7 @@ async def add_batch_volume(message: types.Message, state: FSMContext):
     """Ввод объёма партии"""
     try:
         volume = float(message.text.strip().replace(",", "."))
-        if volume <= 0:
+        if not isfinite(volume) or volume <= 0:
             raise ValueError
 
         await state.update_data(volume=volume)
@@ -11763,7 +11764,7 @@ async def create_pull_culture_callback(
 async def create_pull_volume(message: types.Message, state: FSMContext):
     try:
         volume = float(message.text.strip().replace(",", "."))
-        if volume <= 0:
+        if not isfinite(volume) or volume <= 0:
             raise ValueError
         await state.update_data(volume=volume)
         await message.answer(
@@ -27608,7 +27609,7 @@ async def logistic_volume(message: types.Message, state: FSMContext):
     """Обработка объема"""
     try:
         volume = float(message.text.replace(",", "."))
-        if volume <= 0:
+        if not isfinite(volume) or volume <= 0:
             raise ValueError
 
         await state.update_data(volume=volume)
