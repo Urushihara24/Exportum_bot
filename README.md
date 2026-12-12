@@ -11,7 +11,6 @@ Telegram workflow automation for coordinating grain pools, offers, logistics and
 [![Google Sheets](https://img.shields.io/badge/Google_Sheets-Integration-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)](https://developers.google.com/sheets/api)
 [![pytest](https://img.shields.io/badge/pytest-Verification-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Urushihara24/Exportum_bot/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/Urushihara24/Exportum_bot/actions/workflows/ci.yml)
-[![Security](https://img.shields.io/github/actions/workflow/status/Urushihara24/Exportum_bot/security.yml?branch=main&style=for-the-badge&label=Security)](https://github.com/Urushihara24/Exportum_bot/actions/workflows/security.yml)
 
 </div>
 
@@ -24,7 +23,7 @@ Telegram workflow automation for coordinating grain pools, offers, logistics and
 | **Operations** | role-aware Telegram FSM, notifications, analytics, broadcast and CSV/JSON export |
 | **Data** | in-memory domain state with pickle persistence plus Google Sheets/reporting integrations |
 | **Runtime baseline** | clean-runner verified on Python 3.11 with dependency install, `pip check`, import smoke, compile and shell validation |
-| **Known migration** | `aiogram 2.x` / `aiohttp 3.8.x` modernization is tracked explicitly in issue #3; Python 3.12 is not claimed yet |
+| **Known migration** | [`aiogram 2.x` / `aiohttp 3.8.x` modernization](https://github.com/Urushihara24/Exportum_bot/issues/3); Python 3.12 is not claimed yet |
 
 ## 🚀 Quick start
 
