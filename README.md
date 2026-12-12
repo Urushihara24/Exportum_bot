@@ -28,10 +28,12 @@ Telegram workflow automation for coordinating grain pools, offers, logistics and
 
 ## 🚀 Quick start
 
+Use Python 3.11, the version verified by CI.
+
 ```bash
 cp .env.example .env
 # fill .env with your own values
-python3 -m venv .venv
+python3.11 -m venv .venv
 ./.venv/bin/python -m pip install -r requirements.txt
 ./run.sh
 ```
